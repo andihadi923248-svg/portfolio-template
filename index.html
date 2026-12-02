@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#121214">
+  <meta name="description" content="Alex Rivera — independent developer building thoughtful websites and digital products.">
+  <title>Alex .dev — Developer & Digital Maker</title>
+
+  <!-- Tailwind CSS CDN: ideal for this editable starter template. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Manrope', 'sans-serif'],
+            mono: ['DM Mono', 'monospace']
+          },
+          colors: {
+            ink: '#121214',
+            panel: '#19191d',
+            line: '#303037',
+            pink: '#ff86d7',
+            yellow: '#ffda62',
+            mint: '#71e2bd',
+            blue: '#91a7ff'
+          },
+          boxShadow: {
+            brutal: '5px 5px 0 #303037',
+            'brutal-pink': '5px 5px 0 #ff86d7'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root { color-scheme: dark; }
+    html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+    body { background: #121214; font-family: 'Manrope', sans-serif; }
+    ::selection { background: #ff86d7; color: #121214; }
+    .grid-bg {
+      background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+      background-size: 34px 34px;
+      mask-image: linear-gradient(to bottom, black, transparent 88%);
+    }
+    .brutal { border: 1px solid #34343c; box-shadow: 5px 5px 0 #303037; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+    .brutal:hover { transform: translate(-2px,-2px); box-shadow: 7px 7px 0 #454550; border-color: #555560; }
+    .brutal-sm { border: 1px solid #3b3b43; box-shadow: 3px 3px 0 #303037; }
+    .eyebrow { font: 500 11px 'DM Mono', monospace; letter-spacing: .14em; text-transform: uppercase; }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .project-art { min-height: 190px; position: relative; overflow: hidden; }
+    .project-art::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, transparent 35%, rgba(0,0,0,.16)); pointer-events: none; }
+    .nav-link { transition: color .2s ease; }
+    .nav-link:hover { color: #ff86d7; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+
+<body class="text-zinc-100 antialiased">
+  <div class="fixed inset-0 grid-bg pointer-events-none -z-10"></div>
+
+  <main class="max-w-5xl mx-auto px-5 sm:px-8 py-7 sm:py-10">
+    <!-- Navigation -->
+    <nav class="brutal rounded-2xl bg-panel/95 backdrop-blur px-5 sm:px-7 py-4 flex items-center justify-between gap-4 sticky top-4 z-50" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-1.5 font-extrabold tracking-tight text-white text-lg">
+        <span>alex</span><span class="text-pink">.dev</span>
+      </a>
+      <div class="hidden sm:flex items-center gap-7 text-sm font-semibold text-zinc-400">
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#stack">Stack</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+      <a href="#contact" class="bg-yellow text-ink rounded-xl px-4 py-2.5 text-xs font-extrabold brutal-sm hover:-translate-y-0.5 transition">LET'S TALK ↗</a>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="relative mt-9 sm:mt-12 brutal rounded-[28px] bg-panel p-7 sm:p-12 overflow-hidden reveal">
+      <div class="absolute -right-20 -top-24 w-72 h-72 rounded-full bg-pink/10 blur-3xl"></div>
+      <div class="absolute right-10 top-12 hidden md:block rotate-6 border border-zinc-700 rounded-2xl p-4 bg-ink/70">
+        <div class="flex gap-1.5 mb-5"><i class="w-2 h-2 rounded-full bg-pink"></i><i class="w-2 h-2 rounded-full bg-yellow"></i><i class="w-2 h-2 rounded-full bg-mint"></i></div>
+        <div class="font-mono text-xs text-zinc-500">const passion = <span class="text-mint">"building"</span>;</div>
+        <div class="font-mono text-xs text-zinc-500 mt-2">while (learning) {</div>
+        <div class="font-mono text-xs text-pink ml-4">createSomething();</div>
+        <div class="font-mono text-xs text-zinc-500">}</div>
+      </div>
+
+      <div class="inline-flex items-center gap-2 rounded-full border border-mint/30 bg-mint/10 px-3.5 py-2 text-mint eyebrow mb-7">
+        <span class="w-2 h-2 rounded-full bg-mint animate-pulse"></span>
+        OPEN TO SELECT PROJECTS
+      </div>
+
+      <p class="eyebrow text-zinc-500 mb-4">INDEPENDENT DEVELOPER / DIGITAL MAKER</p>
+      <h1 class="max-w-3xl text-4xl sm:text-6xl lg:text-7xl leading-[1.06] tracking-[-.055em] font-extrabold">
+        I turn ideas into <span class="text-pink">useful</span> digital things<span class="text-yellow">.</span>
+      </h1>
+      <p class="mt-6 max-w-xl text-zinc-400 leading-8 text-sm sm:text-base">
+        Hey, I'm Alex — a developer who enjoys building clean websites, thoughtful interfaces, and small digital products that solve real problems.
+      </p>
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a href="#work" class="bg-pink text-ink rounded-xl px-5 py-3.5 text-sm font-extrabold brutal-sm hover:-translate-y-1 transition">Explore my work <span aria-hidden="true">↗</span></a>
+        <a href="#contact" class="bg-zinc-800 text-white rounded-xl px-5 py-3.5 text-sm font-bold border border-zinc-700 hover:bg-zinc-700 transition">Get in touch</a>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-zinc-800 grid grid-cols-3 gap-4 max-w-lg">
+        <div><p class="text-2xl sm:text-3xl font-extrabold text-white">08<span class="text-pink">+</span></p><p class="eyebrow text-zinc-500 mt-1">PROJECTS</p></div>
+        <div><p class="text-2xl sm:text-3xl font-extrabold text-white">02<span class="text-yellow">+</span></p><p class="eyebrow text-zinc-500 mt-1">YEARS LEARNING</p></div>
+        <div><p class="text-2xl sm:text-3xl font-extrabold text-white">∞</p><p class="eyebrow text-zinc-500 mt-1">IDEAS TO BUILD</p></div>
+      </div>
+    </header>
+
+    <!-- Selected work -->
+    <section id="work" class="mt-20 reveal">
+      <div class="flex items-end justify-between gap-4 mb-7">
+        <div><p class="eyebrow text-pink mb-2">01 / THE PORTFOLIO</p><h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Selected work<span class="text-yellow">.</span></h2></div>
+        <p class="hidden sm:block text-xs text-zinc-500 max-w-44 leading-5 text-right">A few things I've enjoyed bringing to life.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <article class="brutal rounded-2xl bg-panel overflow-hidden flex flex-col">
+          <div class="project-art bg-[#f6d76d] p-6">
+            <div class="absolute inset-5 rounded-xl bg-[#19191d] p-4 rotate-[-2deg] shadow-2xl">
+              <div class="flex justify-between items-center border-b border-zinc-700 pb-3"><span class="font-extrabold text-sm">GOODDAY<span class="text-yellow">.</span></span><span class="text-[9px] text-zinc-400">MENU & ORDER</span></div>
+              <div class="mt-5 grid grid-cols-2 gap-3">
+                <div><div class="h-2 w-14 bg-yellow rounded mb-2"></div><div class="text-white text-xl font-extrabold leading-tight">Fresh food.<br>Good mood.</div><div class="mt-3 h-5 w-16 bg-pink rounded"></div></div>
+                <div class="rounded-lg bg-[#35353c] flex items-center justify-center text-5xl">🍜</div>
+              </div>
+              <div class="flex gap-2 mt-4"><div class="h-7 flex-1 rounded bg-zinc-700"></div><div class="h-7 flex-1 rounded bg-zinc-700"></div><div class="h-7 flex-1 rounded bg-zinc-700"></div></div>
+            </div>
+            <span class="absolute bottom-4 right-5 eyebrow text-ink">01 / WEB DESIGN</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex items-center justify-between gap-3"><span class="eyebrow text-mint">BUSINESS WEBSITE</span><span class="text-xs text-zinc-500">2026</span></div>
+            <h3 class="text-xl font-extrabold mt-3">Goodday — Food & Menu</h3>
+            <p class="text-sm text-zinc-400 leading-7 mt-2">A friendly landing page concept for a neighborhood food business, designed to make the menu easy to explore.</p>
+            <div class="mt-5 pt-4 border-t border-zinc-800 flex items-center justify-between"><span class="text-xs font-mono text-zinc-500">HTML · Tailwind CSS</span><a href="#contact" class="text-xs font-bold text-pink hover:text-white">View project ↗</a></div>
+          </div>
+        </article>
+
+        <article class="brutal rounded-2xl bg-panel overflow-hidden flex flex-col">
+          <div class="project-art bg-[#91a7ff] p-6">
+            <div class="absolute inset-5 rounded-xl bg-[#f4f1eb] p-4 rotate-[2deg] shadow-2xl">
+              <div class="flex justify-between items-center"><span class="font-extrabold text-[#17171a] text-sm">folio<span class="text-[#fa70c8]">.</span></span><span class="text-[9px] text-zinc-500">CREATOR KIT</span></div>
+              <div class="mt-6 text-[#17171a] text-2xl font-extrabold leading-tight">Make your<br>work <span class="text-[#fa70c8]">stand out.</span></div>
+              <div class="mt-3 h-2 w-3/4 bg-zinc-300 rounded"></div><div class="mt-2 h-2 w-1/2 bg-zinc-300 rounded"></div>
+              <div class="mt-5 flex gap-2"><div class="h-8 w-8 rounded-full bg-[#fa70c8]"></div><div class="h-8 w-8 rounded-full bg-[#ffda62]"></div><div class="h-8 w-8 rounded-full bg-[#71e2bd]"></div></div>
+            </div>
+            <span class="absolute bottom-4 right-5 eyebrow text-ink">02 / DIGITAL PRODUCT</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex items-center justify-between gap-3"><span class="eyebrow text-blue">WEBSITE TEMPLATE</span><span class="text-xs text-zinc-500">2026</span></div>
+            <h3 class="text-xl font-extrabold mt-3">Folio — Creator Kit</h3>
+            <p class="text-sm text-zinc-400 leading-7 mt-2">A customizable one-page portfolio template for developers, designers, and independent creators.</p>
+            <div class="mt-5 pt-4 border-t border-zinc-800 flex items-center justify-between"><span class="text-xs font-mono text-zinc-500">HTML · Tailwind CSS</span><a href="#contact" class="text-xs font-bold text-pink hover:text-white">View project ↗</a></div>
+          </div>
+        </article>
+      </div>
+      <p class="text-xs text-zinc-600 mt-4">Note: These are editable demo project cards. Replace them with your real projects and working links.</p>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="mt-20 grid md:grid-cols-[.8fr_1.2fr] gap-8 items-start reveal">
+      <div><p class="eyebrow text-pink mb-2">02 / A LITTLE ABOUT ME</p><h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Curious by nature.<br><span class="text-zinc-500">Builder by choice.</span></h2></div>
+      <div class="brutal rounded-2xl bg-panel p-6 sm:p-8">
+        <p class="text-zinc-300 leading-8 text-sm">I like taking an idea, breaking it into smaller pieces, and turning those pieces into something people can actually use. I care about clear layouts, useful details, and the little interactions that make a website feel considered.</p>
+        <p class="text-zinc-500 leading-7 text-sm mt-4">When I'm not coding, you'll probably find me exploring new places, collecting ideas, or learning something new.</p>
+        <div class="mt-7 flex flex-wrap gap-2"><span class="rounded-lg bg-zinc-800 px-3 py-2 text-xs font-bold text-zinc-300">Curious mindset</span><span class="rounded-lg bg-zinc-800 px-3 py-2 text-xs font-bold text-zinc-300">Detail focused</span><span class="rounded-lg bg-zinc-800 px-3 py-2 text-xs font-bold text-zinc-300">Always learning</span></div>
+      </div>
+    </section>
+
+    <!-- Stack -->
+    <section id="stack" class="mt-20 reveal">
+      <div class="mb-7"><p class="eyebrow text-pink mb-2">03 / TOOLS I USE</p><h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">My toolkit<span class="text-yellow">.</span></h2></div>
+      <div class="brutal rounded-2xl bg-panel p-6 sm:p-8 grid grid-cols-2 sm:grid-cols-3 gap-3">
+        <div class="rounded-xl bg-ink border border-zinc-800 p-4"><span class="text-pink text-xl">⌘</span><p class="font-bold mt-3 text-sm">HTML & CSS</p><p class="text-xs text-zinc-500 mt-1">Structure & styling</p></div>
+        <div class="rounded-xl bg-ink border border-zinc-800 p-4"><span class="text-yellow text-xl">✳</span><p class="font-bold mt-3 text-sm">Tailwind CSS</p><p class="text-xs text-zinc-500 mt-1">Utility-first styling</p></div>
+        <div class="rounded-xl bg-ink border border-zinc-800 p-4"><span class="text-mint text-xl">JS</span><p class="font-bold mt-3 text-sm">JavaScript</p><p class="text-xs text-zinc-500 mt-1">Interactive experiences</p></div>
+        <div class="rounded-xl bg-ink border border-zinc-800 p-4"><span class="text-blue text-xl">◈</span><p class="font-bold mt-3 text-sm">Git & GitHub</p><p class="text-xs text-zinc-500 mt-1">Version control</p></div>
+        <div class="rounded-xl bg-ink border border-zinc-800 p-4"><span class="text-pink text-xl">▧</span><p class="font-bold mt-3 text-sm">Figma</p><p class="text-xs text-zinc-500 mt-1">Interface planning</p></div>
+        <div class="rounded-xl bg-ink border border-zinc-800 p-4"><span class="text-yellow text-xl">＋</span><p class="font-bold mt-3 text-sm">Learning more</p><p class="text-xs text-zinc-500 mt-1">One step at a time</p></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="mt-20 reveal">
+      <div class="brutal rounded-[28px] bg-pink text-ink p-7 sm:p-11 relative overflow-hidden">
+        <div class="absolute -right-8 -bottom-20 text-[220px] leading-none font-black opacity-[.08] select-none" aria-hidden="true">@</div>
+        <p class="eyebrow text-ink/60 mb-3">04 / HAVE A PROJECT IN MIND?</p>
+        <h2 class="max-w-2xl text-4xl sm:text-6xl font-extrabold tracking-[-.05em] leading-[1.05]">Let's make something meaningful.</h2>
+        <p class="mt-5 max-w-lg text-sm leading-7 text-ink/70">Have an idea, a question, or just want to say hello? My inbox is open.</p>
+        <a href="mailto:hello@example.com" class="inline-flex mt-8 items-center gap-3 bg-ink text-white rounded-xl px-5 py-4 text-sm font-extrabold hover:bg-zinc-800 transition">hello@example.com <span>↗</span></a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-9 mt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 border-t border-zinc-800">
+      <div><a href="#home" class="font-extrabold tracking-tight">alex<span class="text-pink">.dev</span></a><p class="text-xs text-zinc-600 mt-1">Designed with curiosity. Built with care.</p></div>
+      <div class="flex flex-wrap gap-4 text-xs font-bold text-zinc-500">
+        <a class="hover:text-pink transition" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a class="hover:text-pink transition" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a class="hover:text-pink transition" href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a>
+      </div>
+      <p class="text-xs text-zinc-600">© <span id="year"></span> Alex Rivera</p>
+    </footer>
+  </main>
+
+  <script>
+    // Update the footer year automatically.
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Reveal sections gently as they enter the screen.
+    const revealItems = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealItems.forEach(item => observer.observe(item));
+    } else {
+      revealItems.forEach(item => item.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>

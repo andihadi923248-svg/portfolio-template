@@ -1,0 +1,30 @@
+FOLIO — PERSONAL PORTFOLIO TEMPLATE LICENSE
+
+Copyright © 2026 Folio. All rights reserved.
+
+1. PERSONAL USE
+You may use, modify, and customize this template for your own personal portfolio.
+
+2. CLIENT PROJECTS
+You may use and customize this template for a single client project per purchased license.
+
+3. MODIFICATION
+You may edit the HTML, CSS, JavaScript, text, images, and other included elements to suit your needs.
+
+4. RESTRICTIONS
+You may NOT:
+- Resell or redistribute the original template files.
+- Share the downloadable source files publicly.
+- Claim the original template design and code as entirely your own.
+- Include the template in another product for redistribution.
+
+5. OWNERSHIP
+The original template structure and included code remain the intellectual property of the template creator. Your custom modifications and personal content remain yours.
+
+6. DISCLAIMER
+This template is provided "as is", without any guarantee that it will meet every user's requirements.
+
+7. SUPPORT
+Support and updates are provided only if explicitly stated on the product page.
+
+By purchasing or using this template, you agree to these terms.
